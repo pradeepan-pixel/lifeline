@@ -1,4 +1,4 @@
-# Life Lane – AI & IoT Traffic Signal System (Demo Kit)
+# Life Lane – IoT Ambulance Priority Traffic Signal System (Demo Kit)
 
 A compact demo that prioritizes ambulances at intersections using ESP32 nodes, Firebase Realtime Database, and a rules-based controller. This repository includes the Arduino sketches and a lightweight web dashboard.
 
